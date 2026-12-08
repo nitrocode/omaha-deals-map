@@ -1577,3 +1577,10 @@ Railway Bar and Grill:
   category: amenity
   geocode_source: photon
   geocode_confidence: high
+El Pueblo Bonito:
+  address: Pueblo Bonito, 2822, North 88th Street, Omaha, Nebraska, 68134
+  lat: 41.2845271
+  lng: -96.049122
+  category: amenity
+  geocode_source: photon
+  geocode_confidence: high

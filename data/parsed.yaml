@@ -1,4 +1,43 @@
 - source: growomaha
+  source_record_id: el-pueblo-bonito
+  source_url: https://growomaha.com/happy-hour/el-pueblo-bonito/
+  name: El Pueblo Bonito
+  record_modified_at: '2026-12-07T18:53:35Z'
+  kind: happy_hour
+  raw_text: Monday-Friday from 3-6PM
+  external_link: null
+  pre_extracted_windows:
+  - day: fri
+    start: '15:00'
+    end: null
+    type: happy_hour
+  - day: mon
+    start: '15:00'
+    end: null
+    type: happy_hour
+  - day: thu
+    start: '15:00'
+    end: null
+    type: happy_hour
+  - day: tue
+    start: '15:00'
+    end: null
+    type: happy_hour
+  - day: wed
+    start: '15:00'
+    end: null
+    type: happy_hour
+  valid_from: null
+  valid_until: null
+  title: null
+  description: null
+  original_price: null
+  sale_price: null
+  savings: null
+  category: null
+  lat: null
+  lng: null
+- source: growomaha
   source_record_id: railway-bar-and-grill
   source_url: https://growomaha.com/happy-hour/railway-bar-and-grill/
   name: Railway Bar and Grill
@@ -3873,54 +3912,6 @@
   lat: null
   lng: null
 - source: growomaha
-  source_record_id: get-real-sandwiches
-  source_url: https://growomaha.com/happy-hour/get-real-sandwiches/
-  name: Get Real Sandwiches
-  record_modified_at: '2022-05-08T20:13:07Z'
-  kind: happy_hour
-  raw_text: Every day from 2-6 PM and includes snacks from $5-8 snacks, $6 sliders,
-    $6 cocktails, $1 off Draft Beers and Cans, and $2 PBR Tall Boys.
-  external_link: null
-  pre_extracted_windows:
-  - day: fri
-    start: '14:00'
-    end: null
-    type: happy_hour
-  - day: mon
-    start: '14:00'
-    end: null
-    type: happy_hour
-  - day: sat
-    start: '14:00'
-    end: null
-    type: happy_hour
-  - day: sun
-    start: '14:00'
-    end: null
-    type: happy_hour
-  - day: thu
-    start: '14:00'
-    end: null
-    type: happy_hour
-  - day: tue
-    start: '14:00'
-    end: null
-    type: happy_hour
-  - day: wed
-    start: '14:00'
-    end: null
-    type: happy_hour
-  valid_from: null
-  valid_until: null
-  title: null
-  description: null
-  original_price: null
-  sale_price: null
-  savings: null
-  category: null
-  lat: null
-  lng: null
-- source: growomaha
   source_record_id: early-bird
   source_url: https://growomaha.com/happy-hour/early-bird/
   name: Early Bird
@@ -4318,10 +4309,10 @@
   source_record_id: foxy-sushi
   source_url: https://growomaha.com/happy-hour/foxy-sushi/
   name: Foxy Sushi
-  record_modified_at: '2021-11-13T22:36:44Z'
+  record_modified_at: '2026-12-07T19:15:31Z'
   kind: happy_hour
-  raw_text: Every day 2-5 PM and Sunday 11 AM- 5 PM. Includes discounted rolls, apps,
-    and discounted bubble smoothies. Available dine-in and drive through.
+  raw_text: Monday-Friday from 3-6PM. and all day Sunday. Includes discounted rolls,
+    apps, and discounted bubble smoothies. Available dine-in and drive through.
   external_link: null
   pre_extracted_windows:
   - day: fri
@@ -4436,7 +4427,7 @@
   source_record_id: gather-omaha
   source_url: https://growomaha.com/happy-hour/gather-omaha/
   name: Gather Omaha
-  record_modified_at: '2021-10-20T17:52:03Z'
+  record_modified_at: '2026-12-07T23:28:21Z'
   kind: happy_hour
   raw_text: "Sunday\u2013 Thursday from 5-6PM, bar area and front patio. Includes\
     \ select half price drinks and food items."
@@ -4786,7 +4777,7 @@
   source_record_id: jdubs-hangout
   source_url: https://growomaha.com/happy-hour/jdubs-hangout/
   name: Jdubs Hangout
-  record_modified_at: '2025-05-06T02:47:37Z'
+  record_modified_at: '2026-12-07T17:41:29Z'
   kind: happy_hour
   raw_text: "Monday- Friday from 3pm \u2013 6pm and all day Sunday. Includes $1 off\
     \ domestic beers and $0.50 off wells."
@@ -5523,10 +5514,9 @@
   source_record_id: industrial-bar-grill
   source_url: https://growomaha.com/happy-hour/industrial-bar-grill/
   name: Industrial Bar & Grill
-  record_modified_at: '2025-04-21T17:53:19Z'
+  record_modified_at: '2026-12-07T23:57:48Z'
   kind: happy_hour
-  raw_text: Monday-Friday from 3-7 PM. Includes $6.50 domestic mini pitchers, $3.25
-    domestic pints, $3.25 domestic bottles and $3.75 wells.
+  raw_text: Monday-Friday from 3-7 PM.
   external_link: null
   pre_extracted_windows:
   - day: fri
@@ -6723,7 +6713,7 @@
   source_record_id: genos-bar-grill
   source_url: https://growomaha.com/happy-hour/genos-bar-grill/
   name: Geno's Bar & Grill
-  record_modified_at: '2019-05-23T21:27:01Z'
+  record_modified_at: '2026-12-07T23:47:41Z'
   kind: happy_hour
   raw_text: Monday-Friday from 3-6 PM and all day Sunday. Includes discounted food
     and drinks.
@@ -9453,7 +9443,7 @@
   source_record_id: mercury
   source_url: https://growomaha.com/happy-hour/mercury/
   name: Mercury
-  record_modified_at: '2018-09-16T02:35:44Z'
+  record_modified_at: '2026-12-07T18:13:28Z'
   kind: happy_hour
   raw_text: Every day from 4-6 PM and all day on Mondays. Select cocktails are 1/2
     off and on Wednesdays all whiskey pours are 1/2 off as well.
@@ -10205,7 +10195,7 @@
   source_record_id: flemings-2
   source_url: https://growomaha.com/happy-hour/flemings-2/
   name: Fleming's
-  record_modified_at: '2025-04-21T19:42:11Z'
+  record_modified_at: '2026-12-07T19:09:34Z'
   kind: happy_hour
   raw_text: Every day from 5-7 PM select drinks/appetizers half off and some HH entree
     specials.
@@ -10974,29 +10964,10 @@
   lat: null
   lng: null
 - source: bigdealsmedia
-  source_record_id: the-woodcliff-restaurant
-  source_url: https://omaha.bigdealsmedia.net/category/restaurants
-  name: The Woodcliff Restaurant
-  record_modified_at: '2026-12-01T01:17:15.309158+00:00'
-  kind: voucher
-  raw_text: ''
-  external_link: https://omaha.bigdealsmedia.net/business/3603/deal/5223
-  pre_extracted_windows: []
-  valid_from: null
-  valid_until: null
-  title: null
-  description: null
-  original_price: 50.0
-  sale_price: 25.0
-  savings: 25.0
-  category: restaurants
-  lat: null
-  lng: null
-- source: bigdealsmedia
   source_record_id: taqueria-el-rey
   source_url: https://omaha.bigdealsmedia.net/category/restaurants
   name: Taqueria El Rey
-  record_modified_at: '2026-12-01T01:17:15.309158+00:00'
+  record_modified_at: '2026-12-08T01:27:00.718308+00:00'
   kind: voucher
   raw_text: ''
   external_link: https://omaha.bigdealsmedia.net/business/5331/deal/7645
