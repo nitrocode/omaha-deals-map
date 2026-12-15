@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "built_at": "2026-12-08T01:29:31.213244+00:00",
+  "built_at": "2026-12-15T09:39:58.449704+00:00",
   "sources": [
     {
       "name": "growomaha",
@@ -904,36 +904,36 @@
           "kind": "happy_hour",
           "source": "growomaha",
           "source_url": "https://growomaha.com/happy-hour/applebees-2/",
-          "raw_text": "Monday-Friday from 3-6 PM and reverse HH from 9-10 PM that includes half off apps, $3-$5 drink specials, and daily drink specials.",
+          "raw_text": "Monday-Friday from 3-5 PM and reverse HH from 9-10 PM that includes half off apps, $3-$5 drink specials, and daily drink specials.",
           "windows": [
             {
               "day": "fri",
               "start": "15:00",
-              "end": "18:00",
+              "end": "17:00",
               "type": "reverse_hh"
             },
             {
               "day": "mon",
               "start": "15:00",
-              "end": "18:00",
+              "end": "17:00",
               "type": "reverse_hh"
             },
             {
               "day": "thu",
               "start": "15:00",
-              "end": "18:00",
+              "end": "17:00",
               "type": "reverse_hh"
             },
             {
               "day": "tue",
               "start": "15:00",
-              "end": "18:00",
+              "end": "17:00",
               "type": "reverse_hh"
             },
             {
               "day": "wed",
               "start": "15:00",
-              "end": "18:00",
+              "end": "17:00",
               "type": "reverse_hh"
             }
           ],
@@ -12564,7 +12564,7 @@
           "kind": "happy_hour",
           "source": "growomaha",
           "source_url": "https://growomaha.com/happy-hour/rusty-nail-2/",
-          "raw_text": "Daily 2-6 PM. Includes several $3-$7 drink specials and $7 select food specials. Daily food and drink specials can be found on this list.",
+          "raw_text": "Daily 2-6 PM. Includes several $3-$7 drink specials and $7 select food specials.",
           "windows": [
             {
               "day": "fri",

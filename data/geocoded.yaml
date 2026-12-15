@@ -6133,10 +6133,10 @@
   source_record_id: rusty-nail-2
   source_url: https://growomaha.com/happy-hour/rusty-nail-2/
   name: Rusty Nail
-  record_modified_at: '2020-06-30T16:36:08Z'
+  record_modified_at: '2026-12-11T22:57:34Z'
   kind: happy_hour
   raw_text: Daily 2-6 PM. Includes several $3-$7 drink specials and $7 select food
-    specials. Daily food and drink specials can be found on this list.
+    specials.
   external_link: null
   pre_extracted_windows:
   - day: fri
@@ -8196,31 +8196,31 @@
   source_record_id: applebees-2
   source_url: https://growomaha.com/happy-hour/applebees-2/
   name: Applebee's
-  record_modified_at: '2025-04-22T16:02:18Z'
+  record_modified_at: '2026-12-11T22:53:45Z'
   kind: happy_hour
-  raw_text: Monday-Friday from 3-6 PM and reverse HH from 9-10 PM that includes half
+  raw_text: Monday-Friday from 3-5 PM and reverse HH from 9-10 PM that includes half
     off apps, $3-$5 drink specials, and daily drink specials.
   external_link: null
   pre_extracted_windows:
   - day: fri
     start: '15:00'
-    end: '18:00'
+    end: '17:00'
     type: reverse_hh
   - day: mon
     start: '15:00'
-    end: '18:00'
+    end: '17:00'
     type: reverse_hh
   - day: thu
     start: '15:00'
-    end: '18:00'
+    end: '17:00'
     type: reverse_hh
   - day: tue
     start: '15:00'
-    end: '18:00'
+    end: '17:00'
     type: reverse_hh
   - day: wed
     start: '15:00'
-    end: '18:00'
+    end: '17:00'
     type: reverse_hh
   valid_from: null
   valid_until: null
@@ -11494,7 +11494,7 @@
   source_record_id: firebirds-wood-fired-grill
   source_url: https://growomaha.com/happy-hour/firebirds-wood-fired-grill/
   name: Firebirds Wood Fired Grill
-  record_modified_at: '2025-12-07T15:17:18Z'
+  record_modified_at: '2026-12-09T18:57:01Z'
   kind: happy_hour
   raw_text: Monday-Friday from 4-6PM in the bar or patio and includes discounted appetizers
     and drink specials.
@@ -12311,7 +12311,7 @@
   source_record_id: taqueria-el-rey
   source_url: https://omaha.bigdealsmedia.net/category/restaurants
   name: Taqueria El Rey
-  record_modified_at: '2026-12-08T01:27:00.718308+00:00'
+  record_modified_at: '2026-12-15T09:37:21.726273+00:00'
   kind: voucher
   raw_text: ''
   external_link: https://omaha.bigdealsmedia.net/business/5331/deal/7645
